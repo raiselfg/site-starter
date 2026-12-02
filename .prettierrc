@@ -1,0 +1,34 @@
+{
+  "printWidth": 80,
+  "tabWidth": 2,
+  "useTabs": false,
+  "semi": true,
+  "singleQuote": true,
+  "jsxSingleQuote": true,
+  "bracketSpacing": true,
+  "objectWrap": "preserve",
+  "bracketSameLine": false,
+  "arrowParens": "always",
+  "proseWrap": "preserve",
+  "endOfLine": "lf",
+  "singleAttributePerLine": false,
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "tailwindFunctions": ["cva", "cn"],
+  "overrides": [
+    {
+      "files": ["apps/web/**/*.{ts,tsx,css}"],
+      "options": {
+        "tailwindStylesheet": "./apps/web/app/globals.css"
+      }
+    },
+    {
+      "files": [
+        "apps/admin/**/*.{ts,tsx,css}",
+        "packages/ui/**/*.{ts,tsx,css}"
+      ],
+      "options": {
+        "tailwindStylesheet": "./packages/ui/src/styles/globals.css"
+      }
+    }
+  ]
+}

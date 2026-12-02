@@ -1,0 +1,17 @@
+.git
+.gitignore
+**/.agents
+**/node_modules
+**/.pnpm-store
+**/.next
+**/dist
+**/out
+**/build
+**/.turbo
+**/.tanstack
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+!**/.env.example
+*.log
+.DS_Store

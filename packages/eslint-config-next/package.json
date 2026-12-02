@@ -1,0 +1,13 @@
+{
+  "name": "@workspace/eslint-config-next",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "exports": "./index.js",
+  "dependencies": {
+    "eslint": "catalog:",
+    "eslint-config-next": "16.4.6",
+    "eslint-config-prettier": "^10.1.9",
+    "typescript-eslint": "catalog:"
+  }
+}

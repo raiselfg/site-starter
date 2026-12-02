@@ -1,0 +1,13 @@
+node_modules
+.next
+.turbo
+.tanstack
+dist
+out
+build
+pnpm-lock.yaml
+**/.agents
+**/.env
+apps/admin/src/routeTree.gen.ts
+apps/web/next-env.d.ts
+**/*.tsbuildinfo
